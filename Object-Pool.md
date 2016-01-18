@@ -13,3 +13,5 @@ Name | Parameters | Description
 # Example
 
 ![](https://github.com/Malakahh/Unity-Tools/blob/master/TutorialImages/objectpoolFiles.PNG) | ![](https://github.com/Malakahh/Unity-Tools/blob/master/TutorialImages/objectpoolInspector.PNG)
+--- | ---
+**Figure A** | **Figure B**
