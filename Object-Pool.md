@@ -11,3 +11,5 @@ Name | Parameters | Description
 `int GetInstanceCountTotal<T>()` | **T:** Object type. | Gets the total instance count of objects of a given type that exists, both in and out of the pool.
 
 # Example
+
+![hi](https://github.com/Malakahh/Unity-Tools/blob/master/TutorialImages/objectpoolFiles.PNG)
