@@ -25,8 +25,7 @@ Figure B shows the inspector view of _ObjectPool_. Error Level determines whethe
 
 The object pool comes with some unit tests, if you wish to run these, make sure that Run Tests is enabled, otherwise turn it off in the inspector, or simply delete the Tests folder.
 
-`
-    class Character : MonoBehaviour
+`class Character : MonoBehaviour
     {
         void Awake()
         {
