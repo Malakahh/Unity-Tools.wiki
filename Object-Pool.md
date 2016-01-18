@@ -12,4 +12,4 @@ Name | Parameters | Description
 
 # Example
 
-![hi](https://github.com/Malakahh/Unity-Tools/blob/master/TutorialImages/objectpoolFiles.PNG)
+![](https://github.com/Malakahh/Unity-Tools/blob/master/TutorialImages/objectpoolFiles.PNG) | ![](https://github.com/Malakahh/Unity-Tools/blob/master/TutorialImages/objectpoolInspector.PNG)
