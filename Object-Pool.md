@@ -88,7 +88,7 @@ Instantiate/acquire a number of objects, and destroy/return every second one.
 Run 10 tests, and average results.
 
 ## Results
-Average time spent
+Average time spent for 10,000 identical GameObjects
 
 Classic | Object Pooled
 --- | ---
