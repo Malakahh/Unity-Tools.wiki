@@ -80,3 +80,18 @@ The object pool comes with some unit tests, if you wish to run these, make sure 
             ObjectPool.Instance.Release<Bullet>(this);
         }
     }
+
+# Performance
+
+## Procedure
+Instantiate/acquire a number of objects, and destroy/return every second one.
+Run 10 tests, and average results.
+
+## Results
+Average time spent
+
+Classic | Object Pooled
+--- | ---
+0.234788 | 0.135989
+
+Here, the Object Pool completed the procedure 42.08% faster.
