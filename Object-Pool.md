@@ -24,7 +24,7 @@ The initial setup is simple. Once imported into Unity, you should have a file tr
 Figure B shows the inspector view of _ObjectPool_. Error Level determines whether eventual exceptions should appear as regular exceptions, or show them in the console of Unity. Display warnings enables whether any warnings should be displayed in the console.
 
 The object pool comes with some unit tests, if you wish to run these, make sure that Run Tests is enabled, otherwise turn it off in the inspector, or simply delete the Tests folder.
-
+```C#
     class Character : MonoBehaviour
     {
         void Awake()
@@ -85,6 +85,7 @@ The object pool comes with some unit tests, if you wish to run these, make sure 
             ObjectPool.Instance.Release<Bullet>(this);
         }
     }
+```
 
 # Performance
 
