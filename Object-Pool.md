@@ -30,7 +30,8 @@ The object pool comes with some unit tests, if you wish to run these, make sure 
         void Awake()
         {
             //We need a lot of Bullets, so we need to make sure we have plenty available at all times.
-            //Once the object pool contains less than 10 bullets, we should start async instatiation of more, such as to keep up with demand.
+            //Once the object pool contains less than 10 bullets, we should start async instatiation of more,
+            //such as to keep up with demand.
             ObjectPool.Instance.SetLowerInstantiationThreshold<Bullet>(10);
         }
 
@@ -43,7 +44,11 @@ The object pool comes with some unit tests, if you wish to run these, make sure 
         void Shoot()
         {
             //Gets a bullet from the objectpool.
-            //If you want to use the object pool for something that inherits from UnityEngine.Object, these needs to be available in the Resources folder, and must be unique. In this case, there must only be one prefab in Resources with the script Bullet attached to it. Having multiple prefabs with the same scripts is undefined behavior. To avoid this, you can use inheritance, and specify, for instance, different kinds of ammunition.
+            //If you want to use the object pool for something that inherits from UnityEngine.Object, 
+            //these needs to be available in the Resources folder, and must be unique. In this case, 
+            //there must only be one prefab in Resources with the script Bullet attached to it.
+            //Having multiple prefabs with the same scripts is undefined behavior.
+            //To avoid this, you can use inheritance, and specify, for instance, different kinds of ammunition.
             Bullet b = ObjectPool.Instance.Acquire<Bullet>();
 
             //Set Bullet position and trajectory
